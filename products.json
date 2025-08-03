@@ -1,0 +1,23 @@
+{
+  "small": {
+    "name": "Small Garden",
+    "price": "1€",
+    "emoji": "🌱",
+    "sellix_product_id": "SELLIX_PRODUCT_ID_1",
+    "role_name": "Customer"
+  },
+  "big": {
+    "name": "Big Garden",
+    "price": "3€",
+    "emoji": "🌳",
+    "sellix_product_id": "SELLIX_PRODUCT_ID_2",
+    "role_name": "Big Buyer"
+  },
+  "tools": {
+    "name": "Garden Tools Pack",
+    "price": "2€",
+    "emoji": "🧤",
+    "sellix_product_id": "SELLIX_PRODUCT_ID_3",
+    "role_name": "Tool Owner"
+  }
+}
